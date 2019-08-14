@@ -12,3 +12,5 @@ CHIDDeviceListSDL(): Couldn't load libSDL2-2.0.so.0, not enumerating devices`
 1. steamclient.so
 
 Внимание! Эти библиотеки 32 битные, если подсунуть 64 битные, то работать не будут!
+### В:А как собрать это чудо?
+О:`g++ -m32 main.cpp -ldl`
